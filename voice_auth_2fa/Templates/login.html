@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+</head>
+<body>
+  <h2>Login</h2>
+  <form method="POST" enctype="multipart/form-data">
+    User ID: <input type="text" name="uid" required><br>
+    PIN: <input type="password" name="pin" required><br>
+    <button type="button" onclick="startRecording()">🎙️ Start Recording</button>
+    <button type="button" onclick="stopRecording()">🛑 Stop Recording</button><br><br>
+    <input type="file" name="audio" id="audioInput" hidden required>
+    <input type="submit" value="Login">
+  </form>
+  <script src="/static/recorder.js"></script>
+</body>
+</html>
